@@ -1,0 +1,11 @@
+{
+  "name": "Color Picker",
+  "description": "Pick any color from the page",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icon.png"
+  }
+}
